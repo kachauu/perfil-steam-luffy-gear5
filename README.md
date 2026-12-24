@@ -6,10 +6,13 @@
 
 Da primeira ideia até ao perfil no ar, feito a falar com o Claude.
 
-### [Abrir o site](https://kachauu.github.io/perfil-steam-luffy-gear5/)
+### [Abrir o site](https://kachauu.github.io/perfil-steam-luffy-gear5/) · [Guia na Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862089678)
 
 **O site está só em português de Portugal (pt-PT).**<br>
 The website is in European Portuguese (pt-PT) only. [English summary below](#english).
+
+O guia na Steam é mais curto e está em 9 línguas.<br>
+The [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3862089678) is shorter and comes in 9 languages: English, Português, Português (Brasil), Español, Français, Deutsch, Русский, 简体中文, 日本語.
 
 </div>
 
