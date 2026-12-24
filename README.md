@@ -1,13 +1,84 @@
-# Perfil da Steam animado, Luffy Gear 5
+<div align="center">
 
-O caminho todo, do primeiro prompt até ao perfil no ar: as mensagens, os prompts das imagens, os passos para enviar as artes para a Steam e quanto custou.
+<img src="img/capa.gif" width="300" alt="Capa animada: o Luffy em Gear 5 a sorrir, com o texto GEAR 5 STEAM GUIDE">
 
-Feito com Claude Opus 5.6, Wan 2.2 (ComfyUI) e ChatGPT.
+# Perfil da Steam animado: Luffy Gear 5
 
-**Ver a página: https://kachauu.github.io/perfil-steam-luffy-gear5/**
+Da primeira ideia até ao perfil no ar, feito a falar com o Claude.
+
+### [Abrir o site](https://kachauu.github.io/perfil-steam-luffy-gear5/)
+
+**O site está só em português de Portugal (pt-PT).**<br>
+The website is in European Portuguese (pt-PT) only. [English summary below](#english).
+
+</div>
+
+## O resultado
+
+| Topo do perfil | Vitrina do Workshop |
+|:---:|:---:|
+| <img src="img/ar-topo.webp" width="380" alt="A arte do topo no perfil: o Luffy a saltar com um raio na mão"> | <img src="img/ar-workshop.webp" width="190" alt="As 10 folhas do Workshop no perfil, a formar duas imagens"> |
+
+No perfil está tudo a mexer. No site vês os vídeos.
+
+## O que encontras no site
+
+- **As minhas mensagens**, por ordem e com a hora, ao lado do que o Claude fez em cada fase.
+- **As tentativas falhadas**, com imagens. Foram várias até acertar no estilo.
+- **Os prompts das 4 imagens base**, os textos de movimento e o que o gerador deve evitar. Tudo com botão de copiar.
+- **Os passos para enviar as artes para a Steam**, com o código do topo.
+- **Modelos de descrição e de caixa de texto**, para trocares pelos teus links.
+- **Quanto custou**, medido no registo da conversa a preço da API. O número só aparece no fim.
+
+## Ferramentas
+
+| Ferramenta | Para quê |
+|---|---|
+| ChatGPT | As 4 imagens base e o guia de estilo |
+| Claude Opus 5.6 | Planear, fazer os scripts, cortar os ficheiros e escrever os textos |
+| Wan 2.2 (ComfyUI) | Animar as imagens, no meu PC |
+| [Steam GIF Uploader](https://chromewebstore.google.com/detail/steam-gif-uploader/jeoaabmjgoolmbhimhimihpkcmdhhlaj) | Enviar as folhas para o Workshop |
+
+## Medidas dos ficheiros
+
+| Peça | Tamanho | Quantas |
+|---|---|---|
+| Arte do topo, peça grande | 506 x 880 | 1 |
+| Arte do topo, coluna | 100 x 880 | 1 |
+| Folha do Workshop | 150 x 1172 | 5 por fila |
+
+PNG animado a 25 imagens por segundo, abaixo de 5 MB por ficheiro. As peças da mesma arte têm de ter o mesmo número de imagens, para mexerem juntas.
+
+> [!WARNING]
+> O envio do topo pede que coles código na consola do navegador, e o do Workshop usa uma extensão de terceiros que trabalha dentro da tua sessão da Steam. Cola só código que percebas e decide tu se confias na extensão.
+
+## Ver no teu PC
+
+O site é um só ficheiro, sem nada para instalar. Descarrega o repositório em **Code > Download ZIP**, extrai e abre o `index.html`.
+
+## English
+
+This is how I made an animated Luffy Gear 5 Steam profile by talking to Claude, from the first idea to the live profile.
+
+**The website is in European Portuguese (pt-PT) only.** Your browser can translate the page. The image prompts are already in English.
+
+It has every message I sent, the failed attempts, the prompts, the upload steps for Steam and what it cost at API prices.
+
+- **Tools:** ChatGPT for the 4 base images, Claude Opus 5.6 for planning, scripts, cutting and texts, and Wan 2.2 (ComfyUI) for the animation.
+- **Top art:** one 506 x 880 piece and one 100 x 880 column.
+- **Workshop:** pieces of 150 x 1172, 5 per row.
+- **Format:** animated PNG, 25 frames per second, under 5 MB per file. Pieces of the same art need the same number of frames.
+
+Only paste console code you understand. The Workshop upload uses a third-party extension that works inside your Steam session, so decide for yourself if you trust it.
+
+## Créditos
+
+A ideia veio dos perfis de [ixKyojin](https://steamcommunity.com/id/ixkyojin) e [FLAKE](https://steamcommunity.com/profiles/76561199025609083). A lista completa, com os guias que li, está [no site](https://kachauu.github.io/perfil-steam-luffy-gear5/#creditos).
+
+O Luffy, o Gear 5 e One Piece são do Eiichiro Oda, da Shueisha e da Toei Animation. Isto é fan art feita com IA, sem ligação oficial a One Piece nem à Valve.
 
 ## Licença
 
-Texto e código: [PolyForm Noncommercial 1.0.0](LICENSE). Podes usar e adaptar para ti, não podes vender. A marca KCU e as personagens não estão incluídas: vê [MARCA.md](MARCA.md).
+O texto e o código têm a licença [PolyForm Noncommercial 1.0.0](LICENSE): podes usar e adaptar para ti, não podes vender. A marca KCU, as personagens e as capturas da Steam ficam de fora. Vê [MARCA.md](MARCA.md).
 
-Fan art, sem ligação oficial a One Piece nem à Valve.
+*Text and code: PolyForm Noncommercial 1.0.0. The KCU brand, the characters and the Steam screenshots are not included.*
