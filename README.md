@@ -4,7 +4,7 @@ O caminho todo, do primeiro prompt até ao perfil no ar: as mensagens, os prompt
 
 Feito com Claude Opus 5.6, Wan 2.2 (ComfyUI) e ChatGPT.
 
-Para ver, abre o ficheiro `index.html` no navegador.
+**Ver a página: https://kachauu.github.io/perfil-steam-luffy-gear5/**
 
 ## Licença
 
