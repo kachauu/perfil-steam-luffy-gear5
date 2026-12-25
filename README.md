@@ -6,7 +6,7 @@
 
 Da primeira ideia até ao perfil no ar, feito a falar com o Claude.
 
-### [Abrir o site](https://kachauu.github.io/perfil-steam-luffy-gear5/) · [Guia na Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862089678)
+### [Abrir o site](https://kachauu.github.io/perfil-steam-luffy-gear5/) · [Ver o vídeo](https://youtu.be/sy6nvvUYdME) · [Guia na Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862089678)
 
 **O site está só em português de Portugal (pt-PT).**<br>
 The website is in European Portuguese (pt-PT) only. [English summary below](#english).
@@ -65,7 +65,7 @@ O site é um só ficheiro, sem nada para instalar. Descarrega o repositório em 
 
 ## English
 
-This is how I made an animated Luffy Gear 5 Steam profile by talking to Claude, from the first idea to the live profile.
+This is how I made an animated Luffy Gear 5 Steam profile by talking to Claude, from the first idea to the live profile. [Watch the video on YouTube](https://youtu.be/sy6nvvUYdME) (17 minutes, in Portuguese).
 
 **The website is in European Portuguese (pt-PT) only.** Your browser can translate the page. The image prompts are already in English.
 
