@@ -26,9 +26,14 @@ No perfil está tudo a mexer. No site vês os vídeos.
 
 ## O que encontras no site
 
+**Atualizado a 25 de dezembro de 2026:** agora vai do passo 0 ao último, como no vídeo.
+
+- **O guia em passos, do 0 ao 10**, com um pedido pronto a colar no Claude em quase todos.
+- **O que usar se não tens uma RTX 3060**: opções grátis e pagas, com ligação às páginas oficiais.
+- **As 4 imagens base em PNG**, para treinares.
 - **As minhas mensagens**, por ordem e com a hora, ao lado do que o Claude fez em cada fase.
 - **As tentativas falhadas**, com imagens. Foram várias até acertar no estilo.
-- **Os prompts das 4 imagens base**, os textos de movimento e o que o gerador deve evitar. Tudo com botão de copiar.
+- **Os prompts das 4 imagens base**, os 4 textos de movimento, as definições e o que o gerador deve evitar. Tudo com botão de copiar.
 - **Como montar as peças no perfil**, depois de estarem na Steam.
 - **Modelos de descrição e de caixa de texto**, para trocares pelos teus links.
 - **Quanto custou**, medido no registo da conversa a preço da API. O número só aparece no fim.
@@ -52,7 +57,7 @@ No perfil está tudo a mexer. No site vês os vídeos.
 PNG animado a 25 imagens por segundo, abaixo de 5 MB por ficheiro. As peças da mesma arte têm de ter o mesmo número de imagens, para mexerem juntas.
 
 > [!WARNING]
-> O envio dos ficheiros não está explicado aqui nem no site. O [contrato da Steam](https://store.steampowered.com/subscriber_agreement/) não permite scripts nem programas de terceiros não autorizados. Lê-o antes de usares ferramentas dessas: o risco é da tua conta.
+> O site mostra o envio pela página da Steam. Não ensina a extensão nem o código que usei, e explica porquê. O [contrato da Steam](https://store.steampowered.com/subscriber_agreement/) não permite scripts nem programas de terceiros não autorizados. Lê-o antes de usares ferramentas dessas: o risco é da tua conta.
 
 ## Ver no teu PC
 
@@ -64,14 +69,16 @@ This is how I made an animated Luffy Gear 5 Steam profile by talking to Claude, 
 
 **The website is in European Portuguese (pt-PT) only.** Your browser can translate the page. The image prompts are already in English.
 
-It has every message I sent, the failed attempts, the prompts, the file sizes and what it cost at API prices.
+**Updated on 25 December 2026:** it now goes from step 0 to the last step, with prompts to paste, options for people without an RTX 3060, and the 4 base images as PNG.
+
+It also has every message I sent, the failed attempts, the file sizes and what it cost at API prices.
 
 - **Tools:** ChatGPT for the 4 base images, Claude Opus 5.6 for planning, scripts, cutting and texts, and Wan 2.2 (ComfyUI) for the animation.
 - **Top art:** one 506 x 880 piece and one 100 x 880 column.
 - **Workshop:** pieces of 150 x 1172, 5 per row.
 - **Format:** animated PNG, 25 frames per second, under 5 MB per file. Pieces of the same art need the same number of frames.
 
-Uploading the files is not covered here or on the website. The [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/) does not allow scripts or unauthorized third-party software. Read it before you use tools like that: the risk is on your account.
+The website covers uploading through the normal Steam page. It does not teach the extension or the code I used, and it explains why. The [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/) does not allow scripts or unauthorized third-party software. Read it before you use tools like that: the risk is on your account.
 
 ## Créditos
 
